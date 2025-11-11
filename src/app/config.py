@@ -11,7 +11,9 @@ class DataStorageConfig(BaseModel):
 
 
 class ModelConfig(BaseModel):
-    ollama_model_name: str = os.getenv("OLLAMA_MODEL_NAME", "qwen3:0.6b")
+    #model_name: str = os.getenv("MODEL_NAME", "qwen3:0.6b")
+    model_name: str = os.getenv("MODEL_NAME", "llama3.1:8b")
+
 
 
 data_storage = DataStorageConfig()

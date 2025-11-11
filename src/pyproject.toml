@@ -22,11 +22,19 @@ package-mode = false
 # ================================
 [tool.poetry.dependencies]
 python = ">=3.10,<3.13"
-langchain = "^0.2.16"
-ollama = "^0.1.9"
-streamlit = "^1.39.0"
+
+# LangChain + Ollama modern stack
+langchain = "1.0.5"
+langchain-ollama = "1.0.0"
+langgraph = "1.0.3"
+langchain-community = "0.4.1"
+
+# Utilities
+ollama = ">=0.6.0,<1.0.0"
 requests = "^2.32.3"
 python-dotenv = "^1.0.1"
+streamlit = "^1.39.0"
+pydantic = ">=2.7,<3"
 
 # ================================
 # Development dependencies

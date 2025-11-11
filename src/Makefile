@@ -3,6 +3,7 @@
 # =========================================================
 
 VENV_DIR = .venv
+POETRY_LOCK_DIR = poetry.lock
 
 # ------------------------
 # HELP
@@ -25,6 +26,7 @@ help:
 .PHONY: env-create-linux
 env-create-linux:
 	rm -rf $(VENV_DIR)
+	rm -rf $(POETRY_LOCK_DIR)
 	python3 -m venv $(VENV_DIR)
 	. $(VENV_DIR)/bin/activate && \
 		poetry config virtualenvs.create false && \
@@ -36,6 +38,7 @@ env-create-linux:
 .PHONY: env-create-windows
 env-create-windows:
 	rmdir /s /q $(VENV_DIR) || exit 0
+	rmdir /s /q $(POETRY_LOCK_DIR) || exit 0
 	python -m venv $(VENV_DIR)
 	poetry config virtualenvs.create false
 	poetry install --with dev

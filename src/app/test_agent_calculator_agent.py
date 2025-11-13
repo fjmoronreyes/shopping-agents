@@ -1,9 +1,8 @@
-from agents.price_calculator import PriceCalculator
+from agents.price_calculator_agent import PriceCalculatorAgent
 import json
 
 
 def test_price_calculator():
-    # Datos de entrada simulando el ToolMessage devuelto por ProductSearch
     mock_input = [
         {
             "producto": "lechuga",
@@ -57,7 +56,7 @@ def test_price_calculator():
         }
     ]
 
-    agent = PriceCalculator()
+    agent = PriceCalculatorAgent()
     result = agent.calculate(mock_input)
     print(result)
 

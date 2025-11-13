@@ -1,4 +1,4 @@
-from agents.product_search import ProductSearch
+from agents.product_search_agent import ProductSearchAgent
 
 if __name__ == "__main__":
     shopping_items = """
@@ -8,7 +8,7 @@ if __name__ == "__main__":
     ]
     """
 
-    agent = ProductSearch(max_results_per_item=3)
+    agent = ProductSearchAgent(max_results_per_item=3)
     result = agent.search(shopping_items)
 
     print("\n=== TEST DEL AGENTE 2 — PRODUCT SEARCH ===")

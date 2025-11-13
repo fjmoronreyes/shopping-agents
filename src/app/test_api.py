@@ -3,7 +3,7 @@ from integrations.mercadona_api import get_all_products
 def print_results(term: str, items):
     print(f"\n=== RESULTADOS MERCADONA para '{term}' ===")
     if not items:
-        print("❌ No se encontraron productos.")
+        print("No se encontraron productos.")
         return
 
     for i, p in enumerate(items, 1):

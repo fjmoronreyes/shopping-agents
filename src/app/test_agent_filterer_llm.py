@@ -1,8 +1,8 @@
-from agents.intention_classifier_agent2 import IntentionClassifierAgent
+from agents.intention_classifier_llm import IntentionClassifierLLM
 
 
 def test_agent():
-    agent = IntentionClassifierAgent()
+    agent = IntentionClassifierLLM()
     text = "Quiero hacer una compra con 1 brick de tomate y una docena de huevos"
     result = agent.chat(text)
 
